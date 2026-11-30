@@ -1,0 +1,9 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Unit tests" type="tests" factoryName="Unittests">
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+    <option name="_new_pattern" value="&quot;test_*.py&quot;" />
+    <option name="_new_target" value="&quot;$PROJECT_DIR$/tests&quot;" />
+    <option name="_new_targetType" value="&quot;PATH&quot;" />
+    <method v="2" />
+  </configuration>
+</component>
