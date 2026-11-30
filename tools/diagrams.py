@@ -104,7 +104,31 @@ def architecture():
     plt.close(fig)
 
 
+def product_pipeline():
+    """Узагальнена схема того, як дані про експеримент проходять через продуктову систему."""
+    fig, ax = plt.subplots(figsize=(11, 4.6))
+    ax.set_xlim(0, 16)
+    ax.set_ylim(0, 6.6)
+    ax.axis("off")
+    box(ax, 0.2, 3.6, 2.9, 2.6, "Клієнт", ["мобільний застосунок", "або сайт", "SDK трекінгу"], "#EDEDED")
+    box(ax, 4.0, 3.6, 3.2, 2.6, "Сервіс експериментів", ["розподіл у групи", "feature flags", "журнал показів"], "#FFF2CC")
+    box(ax, 8.1, 3.6, 3.2, 2.6, "Збір подій", ["колектор / черга", "(Kafka, Pub/Sub)", "сирі логи"], "#DCE6F2")
+    box(ax, 12.2, 3.6, 3.5, 2.6, "Сховище даних", ["BigQuery, Snowflake,", "ClickHouse", "вітрини метрик"], "#E2EFDA")
+    box(ax, 8.1, 0.2, 3.2, 2.5, "Аналіз", ["SQL + Python", "статистичні тести", "дашборди"], "#FCE4D6")
+    box(ax, 4.0, 0.2, 3.2, 2.5, "Рішення", ["викотити / відкласти", "/ перезапустити"], "#FCE4D6")
+    arrow(ax, (3.1, 4.9), (4.0, 4.9))
+    arrow(ax, (7.2, 4.9), (8.1, 4.9))
+    arrow(ax, (11.3, 4.9), (12.2, 4.9))
+    arrow(ax, (13.9, 3.6), (11.3, 1.5))
+    arrow(ax, (8.1, 1.45), (7.2, 1.45))
+    arrow(ax, (4.0, 1.45), (1.6, 3.6))
+    ax.text(1.4, 2.2, "новий реліз", fontsize=8, style="italic", color="#444444")
+    fig.savefig(OUT / "12_product_pipeline.png", dpi=200, bbox_inches="tight")
+    plt.close(fig)
+
+
 if __name__ == "__main__":
     er_diagram()
     architecture()
+    product_pipeline()
     print(f"Схеми збережено в {OUT}")
