@@ -1,0 +1,716 @@
+{
+  "cookie_cats": {
+    "srm": {
+      "n_control": 44692,
+      "n_treatment": 45478,
+      "control_share": 0.4956415659310192,
+      "chi2": 6.851458356437839,
+      "p_value": 0.00885689476278606,
+      "srm_strict": false,
+      "srm_warning": true
+    },
+    "tests": [
+      {
+        "metric": "retention_1",
+        "method": "z-test (дві частки)",
+        "control": 0.44811151884006084,
+        "treatment": 0.4421478517085184,
+        "abs_diff": -0.005963667131542449,
+        "rel_diff_pct": -1.3308444172511866,
+        "ci_low": -0.01245146435056341,
+        "ci_high": 0.0005241300874785108,
+        "statistic": -1.8016126296978403,
+        "p_value": 0.07160637280718962,
+        "significant": false
+      },
+      {
+        "metric": "retention_1",
+        "method": "хі-квадрат 2x2",
+        "control": 0.44811151884006084,
+        "treatment": 0.4421478517085184,
+        "abs_diff": -0.005963667131542449,
+        "rel_diff_pct": -1.3308444172511866,
+        "ci_low": -0.01245146435056341,
+        "ci_high": 0.0005241300874785108,
+        "statistic": 3.245808067486703,
+        "p_value": 0.07160637280719258,
+        "significant": false
+      },
+      {
+        "metric": "retention_1",
+        "method": "бутстреп (2000 ітерацій)",
+        "control": 0.44811151884006084,
+        "treatment": 0.4421478517085184,
+        "abs_diff": -0.005963667131542449,
+        "rel_diff_pct": -1.3308444172511866,
+        "ci_low": -0.012093382178977142,
+        "ci_high": 0.00036680036003059743,
+        "statistic": -0.005947239059023062,
+        "p_value": 0.066,
+        "significant": false
+      },
+      {
+        "metric": "retention_7",
+        "method": "z-test (дві частки)",
+        "control": 0.19005638593036786,
+        "treatment": 0.18182417872377854,
+        "abs_diff": -0.00823220720658932,
+        "rel_diff_pct": -4.331455197514598,
+        "ci_low": -0.013311303574929599,
+        "ci_high": -0.003153110838249042,
+        "statistic": -3.177007875441236,
+        "p_value": 0.0014880299514490616,
+        "significant": true
+      },
+      {
+        "metric": "retention_7",
+        "method": "хі-квадрат 2x2",
+        "control": 0.19005638593036786,
+        "treatment": 0.18182417872377854,
+        "abs_diff": -0.00823220720658932,
+        "rel_diff_pct": -4.331455197514598,
+        "ci_low": -0.013311303574929599,
+        "ci_high": -0.003153110838249042,
+        "statistic": 10.093379040615602,
+        "p_value": 0.0014880299514490893,
+        "significant": true
+      },
+      {
+        "metric": "retention_7",
+        "method": "бутстреп (2000 ітерацій)",
+        "control": 0.19005638593036786,
+        "treatment": 0.18182417872377854,
+        "abs_diff": -0.00823220720658932,
+        "rel_diff_pct": -4.331455197514598,
+        "ci_low": -0.013336171674680162,
+        "ci_high": -0.00316482104032316,
+        "statistic": -0.008197089609780685,
+        "p_value": 0.002,
+        "significant": true
+      },
+      {
+        "metric": "sum_gamerounds",
+        "method": "t-тест Велча",
+        "control": 51.011590441242284,
+        "treatment": 50.84306697743964,
+        "abs_diff": -0.16852346380264294,
+        "rel_diff_pct": -0.3303630848302147,
+        "ci_low": -1.456995983457589,
+        "ci_high": 1.119949055852303,
+        "statistic": -0.2563534332868265,
+        "p_value": 0.7976785264202672,
+        "significant": false
+      },
+      {
+        "metric": "sum_gamerounds",
+        "method": "Манн-Уітні (медіани)",
+        "control": 17.0,
+        "treatment": 16.0,
+        "abs_diff": -1.0,
+        "rel_diff_pct": -5.882352941176471,
+        "ci_low": NaN,
+        "ci_high": NaN,
+        "statistic": 1008535415.5,
+        "p_value": 0.048251160130628544,
+        "significant": true
+      },
+      {
+        "metric": "sum_gamerounds",
+        "method": "бутстреп (2000 ітерацій)",
+        "control": 51.011590441242284,
+        "treatment": 50.84306697743964,
+        "abs_diff": -0.16852346380264294,
+        "rel_diff_pct": -0.3303630848302147,
+        "ci_low": -1.4259255719707808,
+        "ci_high": 1.1251862680112765,
+        "statistic": -0.1673621849931485,
+        "p_value": 0.798,
+        "significant": false
+      }
+    ],
+    "holm": [
+      {
+        "p_raw": 0.07160637280718962,
+        "p_holm": 0.14321274561437924,
+        "reject": false,
+        "metric": "retention_1"
+      },
+      {
+        "p_raw": 0.0014880299514490616,
+        "p_holm": 0.004464089854347184,
+        "reject": true,
+        "metric": "retention_7"
+      },
+      {
+        "p_raw": 0.7976785264202672,
+        "p_holm": 0.7976785264202672,
+        "reject": false,
+        "metric": "sum_gamerounds"
+      }
+    ],
+    "power": {
+      "retention_1": {
+        "p_base": 0.44811151884006084,
+        "n_per_group": 44692,
+        "mde_abs": 0.009320144780386246,
+        "observed_power": 0.43411414621805544,
+        "n_for_1pct_rel": 193145,
+        "n_for_2pct_rel": 48237
+      },
+      "retention_7": {
+        "p_base": 0.19005638593036786,
+        "n_per_group": 44692,
+        "mde_abs": 0.007353135451767572,
+        "observed_power": 0.8855561974540452,
+        "n_for_1pct_rel": 666411,
+        "n_for_2pct_rel": 165959
+      }
+    },
+    "decision": "НЕ ВПРОВАДЖУВАТИ: тестова версія статистично гірша",
+    "prob_gate40_better_r7": 0.001,
+    "prob_gate40_better_r1": 0.033,
+    "rounds_stats": {
+      "count": 90189,
+      "mean": 51.8724567297564,
+      "median": 16.0,
+      "mode": 1.0,
+      "std": 195.05085754200744,
+      "var": 38044.83702787248,
+      "min": 0.0,
+      "q1": 5.0,
+      "q3": 51.0,
+      "p99": 493.0,
+      "max": 49854.0,
+      "skew": 185.43631284312502,
+      "kurtosis": 47130.36963071888
+    },
+    "outlier_methods": [
+      {
+        "method": "IQR, k=1.5",
+        "upper_bound": 120.0,
+        "flagged": 10177,
+        "flagged_pct": 11.28,
+        "mean_after": 23.98,
+        "std_after": 27.48
+      },
+      {
+        "method": "IQR, k=3",
+        "upper_bound": 189.0,
+        "flagged": 5704,
+        "flagged_pct": 6.32,
+        "mean_after": 30.69,
+        "std_after": 39.27
+      },
+      {
+        "method": "Z-score, |z|>3",
+        "upper_bound": 637.0,
+        "flagged": 425,
+        "flagged_pct": 0.47,
+        "mean_after": 47.22,
+        "std_after": 80.66
+      },
+      {
+        "method": "Z-score log1p, |z|>3",
+        "upper_bound": 1620.5,
+        "flagged": 19,
+        "flagged_pct": 0.02,
+        "mean_after": 50.93,
+        "std_after": 98.7
+      }
+    ],
+    "gate_reach": [
+      {
+        "variant": "gate_30",
+        "users": 44692,
+        "share_reached_30": 0.3725,
+        "share_reached_40": 0.3034,
+        "r7_if_reached_30": 0.4385,
+        "r7_if_below_30": 0.0426
+      },
+      {
+        "variant": "gate_40",
+        "users": 45478,
+        "share_reached_30": 0.3651,
+        "share_reached_40": 0.3038,
+        "r7_if_reached_30": 0.4297,
+        "r7_if_below_30": 0.0393
+      }
+    ],
+    "funnel": [
+      {
+        "variant": "gate_30",
+        "step": 1,
+        "step_name": "install",
+        "users": 44692,
+        "from_start": 1.0,
+        "from_prev": NaN
+      },
+      {
+        "variant": "gate_30",
+        "step": 2,
+        "step_name": "played_1_round",
+        "users": 42755,
+        "from_start": 0.9567,
+        "from_prev": 0.9567
+      },
+      {
+        "variant": "gate_30",
+        "step": 3,
+        "step_name": "returned_day_1",
+        "users": 19986,
+        "from_start": 0.4472,
+        "from_prev": 0.4675
+      },
+      {
+        "variant": "gate_30",
+        "step": 4,
+        "step_name": "returned_day_1_and_7",
+        "users": 6668,
+        "from_start": 0.1492,
+        "from_prev": 0.3336
+      },
+      {
+        "variant": "gate_40",
+        "step": 1,
+        "step_name": "install",
+        "users": 45478,
+        "from_start": 1.0,
+        "from_prev": NaN
+      },
+      {
+        "variant": "gate_40",
+        "step": 2,
+        "step_name": "played_1_round",
+        "users": 43421,
+        "from_start": 0.9548,
+        "from_prev": 0.9548
+      },
+      {
+        "variant": "gate_40",
+        "step": 3,
+        "step_name": "returned_day_1",
+        "users": 20062,
+        "from_start": 0.4411,
+        "from_prev": 0.462
+      },
+      {
+        "variant": "gate_40",
+        "step": 4,
+        "step_name": "returned_day_1_and_7",
+        "users": 6492,
+        "from_start": 0.1428,
+        "from_prev": 0.3236
+      }
+    ]
+  },
+  "landing_page": {
+    "srm": {
+      "n_control": 145274,
+      "n_treatment": 145310,
+      "control_share": 0.4999380557773312,
+      "chi2": 0.004459984032155934,
+      "p_value": 0.9467543681597944,
+      "srm_strict": false,
+      "srm_warning": false
+    },
+    "tests": [
+      {
+        "metric": "converted",
+        "method": "z-test (дві частки)",
+        "control": 0.1203863045004612,
+        "treatment": 0.11880806551510564,
+        "abs_diff": -0.0015782389853555567,
+        "rel_diff_pct": -1.310978845894809,
+        "ci_low": -0.003937860245052736,
+        "ci_high": 0.0007813822743416229,
+        "statistic": -1.3109241984234394,
+        "p_value": 0.18988337448195103,
+        "significant": false
+      },
+      {
+        "metric": "converted",
+        "method": "хі-квадрат 2x2",
+        "control": 0.1203863045004612,
+        "treatment": 0.11880806551510564,
+        "abs_diff": -0.0015782389853555567,
+        "rel_diff_pct": -1.310978845894809,
+        "ci_low": -0.003937860245052736,
+        "ci_high": 0.0007813822743416229,
+        "statistic": 1.7185222540121272,
+        "p_value": 0.18988337448194853,
+        "significant": false
+      },
+      {
+        "metric": "converted",
+        "method": "бутстреп (2000 ітерацій)",
+        "control": 0.1203863045004612,
+        "treatment": 0.11880806551510564,
+        "abs_diff": -0.0015782389853555567,
+        "rel_diff_pct": -1.310978845894809,
+        "ci_low": -0.00393235880579161,
+        "ci_high": 0.0007341944376951563,
+        "statistic": -0.0015556212490445663,
+        "p_value": 0.198,
+        "significant": false
+      }
+    ],
+    "power": {
+      "p_base": 0.1203863045004612,
+      "n_per_group": 145274,
+      "mde_abs": 0.003382668355839772,
+      "observed_power": 0.2586673920796918,
+      "n_for_1pct_rel": 1151917,
+      "n_for_2pct_rel": 289213,
+      "n_for_5pct_rel": 46864
+    },
+    "decision": "НЕМАЄ ДОВЕДЕНОГО ЕФЕКТУ: різниця в межах випадкового шуму",
+    "prob_treatment_better": 0.099,
+    "sequential": [
+      {
+        "event_date": "2017-01-02",
+        "n_total": 5712,
+        "p_value": 0.5119334968832461,
+        "abs_diff": -0.005694563517940454,
+        "ci_low": -0.02271190768822035,
+        "ci_high": 0.01132278065233944
+      },
+      {
+        "event_date": "2017-01-03",
+        "n_total": 18920,
+        "p_value": 0.7074091975227335,
+        "abs_diff": -0.0017508259082409522,
+        "ci_low": -0.010893438896152964,
+        "ci_high": 0.00739178707967106
+      },
+      {
+        "event_date": "2017-01-04",
+        "n_total": 32039,
+        "p_value": 0.37429768404720654,
+        "abs_diff": -0.003198317241353929,
+        "ci_low": -0.010253819464797982,
+        "ci_high": 0.003857184982090125
+      },
+      {
+        "event_date": "2017-01-05",
+        "n_total": 44971,
+        "p_value": 0.12694466191101073,
+        "abs_diff": -0.004644664247998531,
+        "ci_low": -0.010609142803014452,
+        "ci_high": 0.0013198143070173888
+      },
+      {
+        "event_date": "2017-01-06",
+        "n_total": 58324,
+        "p_value": 0.5203646180427264,
+        "abs_diff": -0.0017196609115884276,
+        "ci_low": -0.006963317392017187,
+        "ci_high": 0.003523995568840332
+      },
+      {
+        "event_date": "2017-01-07",
+        "n_total": 71537,
+        "p_value": 0.34415825220292107,
+        "abs_diff": -0.002285510307491856,
+        "ci_low": -0.007020910881689369,
+        "ci_high": 0.0024498902667056573
+      },
+      {
+        "event_date": "2017-01-08",
+        "n_total": 84924,
+        "p_value": 0.4618452775392097,
+        "abs_diff": -0.0016329318373615315,
+        "ci_low": -0.005982586859556089,
+        "ci_high": 0.0027167231848330264
+      },
+      {
+        "event_date": "2017-01-09",
+        "n_total": 98167,
+        "p_value": 0.43094251429190333,
+        "abs_diff": -0.0016258289298789752,
+        "ci_low": -0.005671890244527672,
+        "ci_high": 0.0024202323847697218
+      },
+      {
+        "event_date": "2017-01-10",
+        "n_total": 111517,
+        "p_value": 0.9248851808480006,
+        "abs_diff": 0.0001826851050545919,
+        "ci_low": -0.0036150263598355536,
+        "ci_high": 0.003980396569944738
+      },
+      {
+        "event_date": "2017-01-11",
+        "n_total": 124878,
+        "p_value": 0.8956360334189061,
+        "abs_diff": -0.00024002243071566398,
+        "ci_low": -0.003826317558767137,
+        "ci_high": 0.003346272697335809
+      },
+      {
+        "event_date": "2017-01-12",
+        "n_total": 138037,
+        "p_value": 0.9156042696608229,
+        "abs_diff": -0.00018466313368817322,
+        "ci_low": -0.0036000220125704018,
+        "ci_high": 0.0032306957451940553
+      },
+      {
+        "event_date": "2017-01-13",
+        "n_total": 151097,
+        "p_value": 0.6942716468129853,
+        "abs_diff": -0.000653669876408608,
+        "ci_low": -0.00391311993574899,
+        "ci_high": 0.0026057801829317737
+      },
+      {
+        "event_date": "2017-01-14",
+        "n_total": 164244,
+        "p_value": 0.45240192494014564,
+        "abs_diff": -0.0012001244053290588,
+        "ci_low": -0.004330503338270685,
+        "ci_high": 0.001930254527612568
+      },
+      {
+        "event_date": "2017-01-15",
+        "n_total": 177507,
+        "p_value": 0.2876330211049727,
+        "abs_diff": -0.0016327886454260143,
+        "ci_low": -0.004642411312077667,
+        "ci_high": 0.001376834021225638
+      },
+      {
+        "event_date": "2017-01-16",
+        "n_total": 190643,
+        "p_value": 0.2502133061840369,
+        "abs_diff": -0.0017044620461835885,
+        "ci_low": -0.004609834540732511,
+        "ci_high": 0.0012009104483653344
+      },
+      {
+        "event_date": "2017-01-17",
+        "n_total": 203798,
+        "p_value": 0.3593352637765066,
+        "abs_diff": -0.0013161010228124048,
+        "ci_low": -0.004130216252986871,
+        "ci_high": 0.0014980142073620613
+      },
+      {
+        "event_date": "2017-01-18",
+        "n_total": 216883,
+        "p_value": 0.37663027081382916,
+        "abs_diff": -0.0012320244405488456,
+        "ci_low": -0.0039632403859620295,
+        "ci_high": 0.0014991915048643378
+      },
+      {
+        "event_date": "2017-01-19",
+        "n_total": 230013,
+        "p_value": 0.3302440412595732,
+        "abs_diff": -0.0013171764472269115,
+        "ci_low": -0.003968740019695525,
+        "ci_high": 0.0013343871252417018
+      },
+      {
+        "event_date": "2017-01-20",
+        "n_total": 243226,
+        "p_value": 0.39584173748734997,
+        "abs_diff": -0.001116369579746146,
+        "ci_low": -0.0036933647926923295,
+        "ci_high": 0.0014606256332000377
+      },
+      {
+        "event_date": "2017-01-21",
+        "n_total": 256535,
+        "p_value": 0.2137856971468466,
+        "abs_diff": -0.0015920952775537595,
+        "ci_low": -0.0041020621383944115,
+        "ci_high": 0.0009178715832868925
+      },
+      {
+        "event_date": "2017-01-22",
+        "n_total": 269800,
+        "p_value": 0.20830279031432408,
+        "abs_diff": -0.001570982457871739,
+        "ci_low": -0.004018097229958198,
+        "ci_high": 0.0008761323142147197
+      },
+      {
+        "event_date": "2017-01-23",
+        "n_total": 283149,
+        "p_value": 0.15925752470178,
+        "abs_diff": -0.0017166610320091952,
+        "ci_low": -0.004107009438584032,
+        "ci_high": 0.0006736873745656412
+      },
+      {
+        "event_date": "2017-01-24",
+        "n_total": 290584,
+        "p_value": 0.18988337448195103,
+        "abs_diff": -0.0015782389853555567,
+        "ci_low": -0.003937860245052736,
+        "ci_high": 0.0007813822743416229
+      }
+    ],
+    "weekday": [
+      {
+        "variant": "control",
+        "weekday": 0,
+        "visitors": 19997,
+        "conversion_rate": 0.11952,
+        "rank_in_variant": 5
+      },
+      {
+        "variant": "treatment",
+        "weekday": 0,
+        "visitors": 19918,
+        "conversion_rate": 0.11743,
+        "rank_in_variant": 6
+      },
+      {
+        "variant": "control",
+        "weekday": 1,
+        "visitors": 22794,
+        "conversion_rate": 0.1228,
+        "rank_in_variant": 2
+      },
+      {
+        "variant": "treatment",
+        "weekday": 1,
+        "visitors": 22646,
+        "conversion_rate": 0.11949,
+        "rank_in_variant": 2
+      },
+      {
+        "variant": "control",
+        "weekday": 2,
+        "visitors": 23615,
+        "conversion_rate": 0.11675,
+        "rank_in_variant": 6
+      },
+      {
+        "variant": "treatment",
+        "weekday": 2,
+        "visitors": 23533,
+        "conversion_rate": 0.12234,
+        "rank_in_variant": 1
+      },
+      {
+        "variant": "control",
+        "weekday": 3,
+        "visitors": 19748,
+        "conversion_rate": 0.12184,
+        "rank_in_variant": 3
+      },
+      {
+        "variant": "treatment",
+        "weekday": 3,
+        "visitors": 19817,
+        "conversion_rate": 0.11884,
+        "rank_in_variant": 3
+      },
+      {
+        "variant": "control",
+        "weekday": 4,
+        "visitors": 19527,
+        "conversion_rate": 0.12173,
+        "rank_in_variant": 4
+      },
+      {
+        "variant": "treatment",
+        "weekday": 4,
+        "visitors": 19694,
+        "conversion_rate": 0.11821,
+        "rank_in_variant": 4
+      },
+      {
+        "variant": "control",
+        "weekday": 5,
+        "visitors": 19692,
+        "conversion_rate": 0.11583,
+        "rank_in_variant": 7
+      },
+      {
+        "variant": "treatment",
+        "weekday": 5,
+        "visitors": 19934,
+        "conversion_rate": 0.11754,
+        "rank_in_variant": 5
+      },
+      {
+        "variant": "control",
+        "weekday": 6,
+        "visitors": 19901,
+        "conversion_rate": 0.12457,
+        "rank_in_variant": 1
+      },
+      {
+        "variant": "treatment",
+        "weekday": 6,
+        "visitors": 19768,
+        "conversion_rate": 0.11706,
+        "rank_in_variant": 7
+      }
+    ]
+  },
+  "quality_log": [
+    {
+      "experiment": "cookie_cats",
+      "check_name": "raw_rows",
+      "rows_affected": 90189,
+      "note": "рядків у сирому файлі"
+    },
+    {
+      "experiment": "cookie_cats",
+      "check_name": "missing_values",
+      "rows_affected": 0,
+      "note": "рядки з пропусками (видаляються)"
+    },
+    {
+      "experiment": "cookie_cats",
+      "check_name": "duplicate_userid",
+      "rows_affected": 0,
+      "note": "повтори userid (видаляються)"
+    },
+    {
+      "experiment": "cookie_cats",
+      "check_name": "outliers_log_z3",
+      "rows_affected": 19,
+      "note": "гравці з |z(log1p(rounds))| > 3; лишаються в БД з прапорцем is_outlier"
+    },
+    {
+      "experiment": "landing_page",
+      "check_name": "raw_rows",
+      "rows_affected": 294478,
+      "note": "рядків у сирому файлі"
+    },
+    {
+      "experiment": "landing_page",
+      "check_name": "group_page_mismatch",
+      "rows_affected": 3893,
+      "note": "група не відповідає показаній сторінці (видаляються)"
+    },
+    {
+      "experiment": "landing_page",
+      "check_name": "duplicate_userid",
+      "rows_affected": 1,
+      "note": "повторні візити одного користувача (лишаємо перший)"
+    },
+    {
+      "experiment": "landing_page",
+      "check_name": "edge_days_flag",
+      "rows_affected": 13147,
+      "note": "візити за неповні доби 2017-01-02 і 2017-01-24 (лишаються, але враховуються в аналізі)"
+    }
+  ],
+  "figures": {
+    "01_rounds_hist": "C:\\Users\\vt241\\Desktop\\andrey-cursova\\ab_analyzer\\reports\\figures\\01_rounds_hist.png",
+    "02_outliers": "C:\\Users\\vt241\\Desktop\\andrey-cursova\\ab_analyzer\\reports\\figures\\02_outliers.png",
+    "03_bootstrap_retention": "C:\\Users\\vt241\\Desktop\\andrey-cursova\\ab_analyzer\\reports\\figures\\03_bootstrap_retention.png",
+    "04_bootstrap_diff": "C:\\Users\\vt241\\Desktop\\andrey-cursova\\ab_analyzer\\reports\\figures\\04_bootstrap_diff.png",
+    "05_funnel": "C:\\Users\\vt241\\Desktop\\andrey-cursova\\ab_analyzer\\reports\\figures\\05_funnel.png",
+    "06_deciles": "C:\\Users\\vt241\\Desktop\\andrey-cursova\\ab_analyzer\\reports\\figures\\06_deciles.png",
+    "07_daily_conversion": "C:\\Users\\vt241\\Desktop\\andrey-cursova\\ab_analyzer\\reports\\figures\\07_daily_conversion.png",
+    "08_sequential_pvalue": "C:\\Users\\vt241\\Desktop\\andrey-cursova\\ab_analyzer\\reports\\figures\\08_sequential_pvalue.png",
+    "09_power_curve": "C:\\Users\\vt241\\Desktop\\andrey-cursova\\ab_analyzer\\reports\\figures\\09_power_curve.png"
+  }
+}
