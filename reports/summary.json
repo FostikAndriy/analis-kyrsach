@@ -703,14 +703,14 @@
     }
   ],
   "figures": {
-    "01_rounds_hist": "C:\\Users\\vt241\\Desktop\\andrey-cursova\\ab_analyzer\\reports\\figures\\01_rounds_hist.png",
-    "02_outliers": "C:\\Users\\vt241\\Desktop\\andrey-cursova\\ab_analyzer\\reports\\figures\\02_outliers.png",
-    "03_bootstrap_retention": "C:\\Users\\vt241\\Desktop\\andrey-cursova\\ab_analyzer\\reports\\figures\\03_bootstrap_retention.png",
-    "04_bootstrap_diff": "C:\\Users\\vt241\\Desktop\\andrey-cursova\\ab_analyzer\\reports\\figures\\04_bootstrap_diff.png",
-    "05_funnel": "C:\\Users\\vt241\\Desktop\\andrey-cursova\\ab_analyzer\\reports\\figures\\05_funnel.png",
-    "06_deciles": "C:\\Users\\vt241\\Desktop\\andrey-cursova\\ab_analyzer\\reports\\figures\\06_deciles.png",
-    "07_daily_conversion": "C:\\Users\\vt241\\Desktop\\andrey-cursova\\ab_analyzer\\reports\\figures\\07_daily_conversion.png",
-    "08_sequential_pvalue": "C:\\Users\\vt241\\Desktop\\andrey-cursova\\ab_analyzer\\reports\\figures\\08_sequential_pvalue.png",
-    "09_power_curve": "C:\\Users\\vt241\\Desktop\\andrey-cursova\\ab_analyzer\\reports\\figures\\09_power_curve.png"
+    "01_rounds_hist": "C:\\Users\\babod\\Desktop\\ab_analyzer\\reports\\figures\\01_rounds_hist.png",
+    "02_outliers": "C:\\Users\\babod\\Desktop\\ab_analyzer\\reports\\figures\\02_outliers.png",
+    "03_bootstrap_retention": "C:\\Users\\babod\\Desktop\\ab_analyzer\\reports\\figures\\03_bootstrap_retention.png",
+    "04_bootstrap_diff": "C:\\Users\\babod\\Desktop\\ab_analyzer\\reports\\figures\\04_bootstrap_diff.png",
+    "05_funnel": "C:\\Users\\babod\\Desktop\\ab_analyzer\\reports\\figures\\05_funnel.png",
+    "06_deciles": "C:\\Users\\babod\\Desktop\\ab_analyzer\\reports\\figures\\06_deciles.png",
+    "07_daily_conversion": "C:\\Users\\babod\\Desktop\\ab_analyzer\\reports\\figures\\07_daily_conversion.png",
+    "08_sequential_pvalue": "C:\\Users\\babod\\Desktop\\ab_analyzer\\reports\\figures\\08_sequential_pvalue.png",
+    "09_power_curve": "C:\\Users\\babod\\Desktop\\ab_analyzer\\reports\\figures\\09_power_curve.png"
   }
 }
